@@ -1,26 +1,25 @@
-# Software-Project-008 🚀
+# Software Project 008
 
-## Description
-This is a professional software project repository part of a structured portfolio. It demonstrates clean code practices and organized project architecture.
+> A documented portfolio foundation by **ANWAR** for future software, automation, or digital-product work.
 
-## 🛠️ Features
-- Modular Architecture
-- Automated Testing Setup
-- Professional Documentation
-- Clean Code Standards
+## Current status
 
-## 📂 Project Structure
-```
-├── src/        # Source code
-├── docs/       # Documentation
-├── tests/      # Unit and Integration tests
-└── README.md   # Project overview
-```
+This repository is intentionally kept as a clean, public scaffold. It demonstrates a maintainable project layout without claiming functionality that has not yet been implemented.
 
-## 🚀 Getting Started
-1. Clone the repository.
-2. Follow the installation guide in `docs/`.
-3. Run tests using `npm test` or `pytest`.
+## Structure
 
----
-*Created by ANWAR*
+| Path | Purpose |
+|---|---|
+| `src/` | Application or library source code |
+| `tests/` | Unit and integration tests |
+| `docs/` | Technical documentation and decisions |
+| `.gitignore` | Files excluded from version control |
+| `LICENSE` | Open-source licensing terms |
+
+## Planned development standard
+
+Future implementations will follow the standards documented in [Professional Development Standards](https://github.com/ANWAREASDZX/Professional-Development-Standards), with emphasis on readable code, explicit documentation, tests, and small maintainable changes.
+
+## Contact
+
+For design, development, books, or reusable code templates, contact ANWAR through [Telegram](https://t.me/ANWARStudioBot).
